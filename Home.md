@@ -5,7 +5,7 @@ This Wiki is the basic documentation of the code and data to generate the Intern
 
 ***
 
-Please see the README.md file for a complete description of each program and how to build clean worlds.
+Please see the [README.md](https://github.com/SurfaceTemp/ISTI_Clean_Worlds/blob/master/README.md) file for a complete description of each program and how to build clean worlds.
 
 
 ***
