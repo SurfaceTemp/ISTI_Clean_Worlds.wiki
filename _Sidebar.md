@@ -1,0 +1,1 @@
+![ISTI Logo](https://github.com/SurfaceTemp/ISTI_Clean_Worlds/blob/master/IMAGES/International-Sfc-Temp-Initiative-Icon_for-web.jpg)
